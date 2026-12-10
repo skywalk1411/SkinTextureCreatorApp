@@ -1,0 +1,161 @@
+Skin Texture Creator - License Agreement
+
+Copyright (c) 2025-2026 skywalk1411. All rights reserved.
+
+This agreement covers the Skin Texture Creator application: the installers,
+the program files, and every version and update of them (together, "the
+Software"). By downloading, installing or using the Software, you agree to
+this agreement. If you do not agree, do not download, install or use it.
+
+
+1. WHAT YOU MAY DO
+
+   skywalk1411 grants you a free, personal, non-exclusive, non-transferable
+   license to download, install and use the Software on any number of devices
+   you own or control, for any purpose, including making skins and textures
+   for commercial use as described in section 3.
+
+
+2. WHAT YOU MAY NOT DO
+
+   Unless skywalk1411 gives you written permission, you may not:
+
+   a. copy, re-upload, mirror, share or distribute the Software or any part
+      of it, by any means, including other websites, file hosts, app stores,
+      launchers, bundles or packs. Share a link to the official download page
+      instead;
+   b. sell, rent, lease, sublicense or otherwise charge for the Software, or
+      offer it as part of a paid product or service;
+   c. modify, translate or adapt the Software, or create derivative works
+      based on it;
+   d. decompile, disassemble, de-obfuscate or reverse engineer the Software,
+      or try to extract its source code, except where applicable law
+      expressly allows this despite this restriction;
+   e. remove, hide or change any copyright notice, name, logo or license
+      information in the Software;
+   f. present the Software, or any copy or derivative of it, as your own
+      work, or use it to build a competing tool.
+
+
+3. YOUR SKINS AND TEXTURES ARE YOURS
+
+   Images, skins, textures, project files and other content that you create
+   with the Software ("Your Content") belong to you. skywalk1411 claims no
+   ownership of Your Content and places no restriction on how you use it:
+   you may use, share, publish and sell Your Content, including commercially.
+   No credit is required, although it is appreciated.
+
+   You are responsible for having the rights to anything you import into the
+   Software, and for following the rules of any game or platform where you
+   use Your Content.
+
+
+4. GAME ASSETS AND TRADEMARKS
+
+   Kirka, its name, and the weapon and character models and base textures
+   included in the Software for previewing and painting belong to their
+   respective owners. They are not licensed to you under this agreement,
+   and skywalk1411 makes no claim to them.
+
+
+5. OWNERSHIP
+
+   The Software is licensed, not sold. skywalk1411 keeps all rights, title
+   and interest in the Software, including all copyright and other
+   intellectual property rights. All rights not expressly granted in this
+   agreement are reserved.
+
+
+6. THIRD-PARTY SOFTWARE
+
+   The Software includes third-party open source components, which are
+   licensed to you under their own licenses, not under this agreement. Those
+   licenses, and the notices they require, are listed in the THIRD-PARTY
+   NOTICES section at the end of this file and in the files LICENSE.electron.txt
+   and LICENSES.chromium.html installed with the Software. Nothing in this
+   agreement limits your rights under those licenses.
+
+
+7. UPDATES AND CHANGES
+
+   skywalk1411 may update, change or stop providing the Software at any time.
+   New versions are covered by this agreement, or by the agreement that comes
+   with them.
+
+
+8. TERMINATION
+
+   This license ends automatically if you break any of its terms. When it
+   ends, you must stop using the Software and delete all copies of it.
+   Section 3 (your ownership of Your Content) survives termination.
+
+
+9. NO WARRANTY
+
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. YOU USE IT AT YOUR
+   OWN RISK. KEEP BACKUPS OF YOUR WORK.
+
+
+10. LIMITATION OF LIABILITY
+
+   TO THE FULLEST EXTENT PERMITTED BY LAW, IN NO EVENT SHALL skywalk1411 BE
+   LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, INCLUDING LOSS OF DATA,
+   WORK OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE,
+   ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR ITS USE.
+
+
+11. GENERAL
+
+   If any part of this agreement is found unenforceable, the rest stays in
+   effect. Some places do not allow certain of the limitations above; in
+   those places they apply only as far as the law allows. For permissions
+   beyond this agreement, contact skywalk1411 through GitHub.
+
+
+==============================================================================
+THIRD-PARTY NOTICES
+==============================================================================
+
+------------------------------------------------------------------------------
+three.js  (https://threejs.org)
+------------------------------------------------------------------------------
+
+The MIT License
+
+Copyright © 2010-2026 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+------------------------------------------------------------------------------
+Electron  (https://www.electronjs.org)
+------------------------------------------------------------------------------
+
+Electron is licensed under the MIT License, Copyright (c) Electron
+contributors and GitHub Inc. Its full license is in LICENSE.electron.txt,
+installed with the Software.
+
+------------------------------------------------------------------------------
+Chromium and its components
+------------------------------------------------------------------------------
+
+Electron includes Chromium, which is licensed under the BSD 3-Clause License
+and contains components under other open source licenses. Their full licenses
+are in LICENSES.chromium.html, installed with the Software.
