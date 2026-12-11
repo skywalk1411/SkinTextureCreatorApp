@@ -4,6 +4,8 @@ A desktop editor for painting Kirka weapon and character skins in 3D: layers, ma
 
 Prefer the browser? The same app runs online at **https://kirka.lukeskywalk.com/skinTextureCreator/**.
 
+Need help? Join our Discord at **https://discord.gg/nxT4hN2pEK**.
+
 <img width="1426" height="893" alt="image" src="https://github.com/user-attachments/assets/3307c10d-f660-4e81-b29e-09a215f74903" />
 
 
