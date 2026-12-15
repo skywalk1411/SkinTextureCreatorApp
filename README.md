@@ -42,4 +42,4 @@ Skin Texture Creator is free to download and use, but it is **not open source**.
 
 Please don't re-upload, redistribute, sell or modify the app; share a link to this page instead. See [LICENSE.txt](LICENSE.txt) for the full terms and third-party notices.
 
-Kirka, its name, and its game models and textures belong to their respective owners.
+[Kirka.io](https://kirka.io), its name, and its game models and textures belong to their respective owners.
