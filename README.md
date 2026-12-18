@@ -8,7 +8,7 @@ Prefer the browser? The same app runs online at **https://kirka.lukeskywalk.com/
 
 Need help? Join our Discord at **https://discord.gg/nxT4hN2pEK**.
 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/6aa440e3-0c57-441e-9b99-7d16b38cb85d" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/a6423aaf-c5b7-40a0-ae4f-0678e667befa" />
 
 
 ## Download
