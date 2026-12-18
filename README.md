@@ -2,7 +2,7 @@
 
 
 
-A desktop editor for painting Kirka weapon and character skins in 3D: layers, masks, smart materials, PBR material channels (roughness, metallic, height, emissive), baked ambient occlusion, text and decals, and live collaboration sessions.
+A desktop editor for painting Kirka weapon and character skins in 3D: layers, masks, smart materials, PBR material channels (roughness, metallic, height, emissive), baked ambient occlusion, text and decals, and live collaboration sessions. It also paints the Protox.io weapons and exports them as Protox.io shader skins.
 
 Prefer the browser? The same app runs online at **https://kirka.lukeskywalk.com/skinTextureCreator/**.
 
