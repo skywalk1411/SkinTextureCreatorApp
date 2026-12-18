@@ -1,12 +1,14 @@
 # Skin Texture Creator
 
+
+
 A desktop editor for painting Kirka weapon and character skins in 3D: layers, masks, smart materials, PBR material channels (roughness, metallic, height, emissive), baked ambient occlusion, text and decals, and live collaboration sessions.
 
 Prefer the browser? The same app runs online at **https://kirka.lukeskywalk.com/skinTextureCreator/**.
 
 Need help? Join our Discord at **https://discord.gg/nxT4hN2pEK**.
 
-<img width="1426" height="893" alt="image" src="https://github.com/user-attachments/assets/3307c10d-f660-4e81-b29e-09a215f74903" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/6aa440e3-0c57-441e-9b99-7d16b38cb85d" />
 
 
 ## Download
@@ -43,3 +45,5 @@ Skin Texture Creator is free to download and use, but it is **not open source**.
 Please don't re-upload, redistribute, sell or modify the app; share a link to this page instead. See [LICENSE.txt](LICENSE.txt) for the full terms and third-party notices.
 
 [Kirka.io](https://kirka.io), its name, and its game models and textures belong to their respective owners.
+
+[Protox.io](https://protox.io), its name, and its game models (including the rigged models from the developers' [coding resources](https://github.com/protoxio/coding-resources)) and textures belong to their respective owners.
